@@ -160,7 +160,7 @@ def main(args):
 
 
         ''' save graph '''
-        plt.figure()
+        """plt.figure()
         plt.plot(np.linspace(1, idx_epoch+1, len(psnr_list)), psnr_list, label = "Epoch PSNR Train")
         if args.validation:
             plt.plot(psnr_list_val_idx, psnr_list_val, label = "Epoch PSNR Validation")
@@ -173,7 +173,7 @@ def main(args):
         plt.savefig(fname)
         plt.clf()
         plt.close()
-
+"""
         # ''' scheduler '''
         # scheduler.step()
 
